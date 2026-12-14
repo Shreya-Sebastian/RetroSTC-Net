@@ -211,7 +211,7 @@ function update(){
   document.getElementById('accA').textContent = W.acc[i].toFixed(2);
   const k = W.stc[i];
   document.getElementById('explain').textContent =
-    k>0.6 ? 'Tag and products overlap, so most of task A is captured and survives the delay.' :
+    k>0.6 ? 'Tag and products overlap, so most of task A is captured, then held through the delay.' :
     k>0.2 ? 'Tag and products only partly overlap, so part of task A is captured.' :
     (d<0 ? 'The products have faded before task A is learned, so nothing is captured.' : 'The tag has faded by the time the event arrives, so task A is lost.');
   wc.data.datasets[3].data = W.delta.map((x,j)=> j===i ? W.stc[j] : null);
